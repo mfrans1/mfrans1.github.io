@@ -11,8 +11,14 @@ author_profile: true
   {% include archive-single.html %}
 {% endfor %}
 
+# Shortwave Infrared Spectroscopic Retrieval of Anthopogenic Ammonia Emissions
+![ammonia retrieval](../files/ammonia.jpg)
+Anthropogenic ammonia emissions cause widespread ecological harm and pose a significant risk to human health. Characterizing atmospheric ammonia at high resolution remains challenging and motivates the development of remote sensing techniques. Historically, ammonia retrievals have been dominated by thermal infrared observations, while shortwave infrared spectroscopy has more recently emerged as a promising alternative. 
+
+This project presented an optimal estimation and matched filter pipeline for retrieving ammonia enhancements and evaluated their performance through comparative case studies in Uzbekistan and Pakistan using the Tanager-1 hyperspectral satellite. The retrieved plume enhancements are broadly consistent in magnitude and spatial structure with previously reported results, demonstrating the potential of shortwave infrared observations for ammonia retrieval. Results from this investigation are being summarized for a peer-review paper. 
+
 # Climatology of Alpine Snow
-![](../files/EasternSnowCon_SLR_Poster.jpg)
+![slr climatology](../files/EasternSnowCon_SLR_Poster.jpg)
 Solid-to-Liquid Ratio is measure of snow density, relating depth of snow to the depth of meltwater. An SLR of 10:1 corresponds to 10 inches of snow melting down to 1 inch of water. It is a variable useful in Quantitative Precipitation Forecasts as well as avalanche forecasting, but continues to be misrepresented in the Eastern US. Studies have found a ~10:1 average representative of conditions across the contiguous US. However, Mount Washington is a particularly unique alpine extreme environment, and has snow conditions distinct from the rest of the nation. This project investigated SLR for snow on the summit of Mount Washington to supplement an ongoing research project at the [Mount Washington Observatory](https://mountwashington.org/research/current-research-projects/solid-to-liquid-ratio-analysis/) (for contribution, see 2025 presentation); aiming to understand: how SLR varies at the summit, what variables influence SLR, and whether our methodology for collecting snow data is robust. 
 
 The project produced a climatological analysis of SLR, wind, and temperatures for the summit of Mount Washington from 1980-2024. From this investigation we validated that our snow data collection method is robust against the weather extremes on Mount Washington. Furthermore, we found SLR is significantly different from the 10:1 average for the contiguous US, and that SLR varies dramatically through the snow year. We also found SLR to be dependent on temperature but not on wind. Results from this project have been presented at the 81st Eastern Snow Conference in Syracuse NY 2025. 

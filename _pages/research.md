@@ -13,25 +13,25 @@ author_profile: true
 
 # Shortwave Infrared Spectroscopic Retrieval of Anthopogenic Ammonia Emissions
 ![ammonia retrieval](../files/ammonia.jpg)
-Anthropogenic ammonia emissions cause widespread ecological harm and pose a significant risk to human health. Characterizing atmospheric ammonia at high resolution remains challenging and motivates the further development of remote sensing techniques. Historically, ammonia retrievals have been dominated by thermal infrared observations, while shortwave infrared spectroscopy (SWIR)has more recently emerged as a promising alternative. 
+Anthropogenic ammonia emissions cause widespread ecological harm and pose a significant risk to human health. Characterizing atmospheric ammonia at high resolution remains challenging and motivates the further development of remote sensing techniques. Historically, ammonia retrievals have been dominated by thermal infrared observations, while shortwave infrared spectroscopy (SWIR)has more recently emerged as a promising alternative. This project presented an matched filter and optimal estimation pipeline for retrieving ammonia enhancements. To facilitate SWIR retrieval of ammonia, an atmospheric radiative transfer model for shortwave infrared frequencies was developed to be used as a forward model, utilizing the HITRAN API for line absorptions in a non-scattering atmosphere.
 
-This project presented an optimal estimation and matched filter pipeline for retrieving ammonia enhancements and evaluated their performance through comparative case studies in Uzbekistan and Pakistan using the Tanager-1 hyperspectral satellite. To facilitate SWIR retrieval of ammonia, an atmospheric radiative transfer model for shortwave infrared frequencies was developed to be used as a forward model, utilizing the HITRAN API for line absorptions in a non-scattering atmosphere.
-
-Matched filter 
-
+Matched filter estimates the ammonia enhancement $\hat\alpha$ from an observed spectrum $\vec{y}$ by:
 $$
 \begin{align*}
     \hat\alpha = \frac{(\vec{y} - \vec{\mu})^T\Sigma^{-1}\vec{t}}{\vec{t}^T\Sigma^{-1}\vec{t}}
 \end{align*}
 $$
+Where $\Sigma$ and $\vec\mu$ are the scene covariance and mean spectral radiance taken from scene pixels, and $\vec{t}$ is the target signature (a spectral response due to ammonia). 
 
-optimal estimation
+Optimal estimation (OEM) provides a physical inversion framework. A radiative transfer model $F(\vec{x})$ estimates a spectral observation $\vec{y}$ from a state vector $\vec{x}$ through $\vec{y} = F(\vec{x}) + \epsilon$. The error is minimized through the cost function $J(\vec x)$:
 $$
 \begin{align*}
     J(\vec{x}) = (\vec{y} - F(\vec{x}))^T S_\epsilon^{-1} (\vec{y} - F(\vec{x})) + (\vec{x} - \vec{x}_a)^T S_a^{-1} (\vec{x} - \vec{x}_a)
 \end{align*}
 $$
-The retrieved plume enhancements are broadly consistent in magnitude and spatial structure with previously reported results, demonstrating the potential of shortwave infrared observations for ammonia retrieval. Results from this investigation are being summarized for a peer-review paper. 
+Where $\vec{x_a}$ and $S_a$ are the apriori state and associated covariance, and $S_\epsilon$ is the measurement covariance.
+
+The benefits and drawbacks of both respective methods are discussed in the report, but generally the retrieved plume enhancements for all methods are consistent in magnitude and spatial structure with previously reported results, demonstrating the potential of shortwave infrared observations for ammonia retrieval. Results from this investigation are being summarized for a peer-review paper. 
 
 # Climatology of Alpine Snow
 ![slr climatology](../files/EasternSnowCon_SLR_Poster.jpg)

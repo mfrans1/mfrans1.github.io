@@ -22,7 +22,10 @@ For adequate illumination, we have a rather ambitious aquisition geometry (follo
 
 Notice the approximate alignment of acquisition features and the model layers. This may cause aliasing errors.
 ![starting model](../files/models.png)
+*True model is illustrated on the right, with U-shaped acquisition geometry around the domain providing adequate illumination. Right shows the starting (a priori) model prior to inversion.*
 ![final model](../files/inverted.png)
+*Comparison of true model (left) and final inversion model (right). Visually many of the key features were retrieved correctly.*
+
 The final inverted model resembles the truth fairly well, the surface undulating layers are captured decently, and the four circular anomalies are retrieved correctly. They agree with the truth both in location as well as (broadly) in magnitude. Illumination of the scene struggles more in the lower parts of the domain, consequently it appears the error is larger. In a virtual experiment like this one we could correct it with acquisition geometry along the bottom of the domain... though that would be unrealistic.
 
 ## VloeiStof - Python based Navier Stokes Tool
@@ -30,8 +33,11 @@ VloeiStof is dutch for "fluid".
 
 Working with big CFD codes is a lot, steep learning curve and expensive to run. The idea of VloeiStof is to have a python based rapid prototyping tool. It solves the 2D incompressible navier stokes equations using Chorins projection methon. It uses a standard scientific python tech-stack, making it feel pretty familiar for most people. Check it out on my github! 
 ![design](../images/microfluidic_device_design.png)
+*Example design of a microfluidic device for which we are interested in finding the flow field. Vloeistof is easily generalizable so rapid prototyping of devices like this is easy.*
+
 Imagine we are designing a mirofluidic device like the one above. VloeiStof lets use simulate how fluid would flow through its geometry. Flow analysis estimates error around 1.23%! Pretty good for a lightweight tool! [Check out the repo!](https://github.com/mfrans1/VloeiStof)
 ![solution](../images/microfluidic_device_solution.png)
+*Solved Flow field of the microfluidic device discussed.*
 
 
 ## Navier Stokes Solver and Distributed Memory Parallelization
@@ -62,6 +68,7 @@ This project applied 10,000 years of synthetic hurricane track data developed by
 
 ## Benzie Conservation District Volunteer Data Science Project
 ![connections](../files/connections3.png)
+*Summary of all the boater pathways between major Lakes in the region. Thickness of lines illustrates a high relative flow of boater movement.*
 
 Invasive species pose a serious threat to freshwater ecosystems, yet the state of Michigan currently lacks the infrastructure to effectively assess and manage their spread. As part of the Benzie Conservation District’s long-term initiative to develop an aquatic invasive species (AIS) risk assessment for recreational boating and angling pathways in Benzie, Manistee, Grand Traverse, and Leelanau Counties, this project focused on cleaning and analyzing three years of in-situ boater movement data. The raw dataset, compiled from handwritten records collected at regional boat launches, was standardized using fuzzy matching with cosine similarity to align trip entries with the State of Michigan’s official GIS lake registry, resulting in an 89% successful match rate. A network analysis was then performed to identify high-risk transmission pathways between lakes, with interactive Folium maps used to visualize these relationships and inform spatial risk. The resulting insights contribute to ongoing efforts to model AIS spread and have been incorporated into grant proposals for congressional funding to support boat-washing stations and further research.
 <figure style="text-align: center;">

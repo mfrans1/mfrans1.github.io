@@ -13,6 +13,8 @@ author_profile: true
 
 # Shortwave Infrared Spectroscopic Retrieval of Anthopogenic Ammonia Emissions
 ![ammonia retrieval](../files/ammonia.jpg)
+*Top figure is retrieval of anthropogenic ammonia plumes from a fertilizer facility in Uzbekistan.Bottom figure is retrieval of the same facility (and time) done by Balasus et al. Visually the retrievals are identical.*
+
 Anthropogenic ammonia emissions cause widespread ecological harm and pose a significant risk to human health. Characterizing atmospheric ammonia at high resolution remains challenging and motivates the further development of remote sensing techniques. Historically, ammonia retrievals have been dominated by thermal infrared observations, while shortwave infrared spectroscopy (SWIR)has more recently emerged as a promising alternative. This project presented an matched filter and optimal estimation pipeline for retrieving ammonia enhancements. To facilitate SWIR retrieval of ammonia, an atmospheric radiative transfer model for shortwave infrared frequencies was developed to be used as a forward model, utilizing the HITRAN API for line absorptions in a non-scattering atmosphere.
 
 Matched filter estimates the ammonia enhancement $\hat\alpha$ from an observed spectrum $\vec{y}$ by:

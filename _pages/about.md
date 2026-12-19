@@ -43,11 +43,14 @@ Developed a navier stokes solver in C++ for distributed memory systems using MPI
 ## Shortwave Infrared Spectroscopic retrieval of anthropogenic ammonia emissions
 Developed an optimal estimation and matched filter retrieval pipeline for anthropogenic ammonia using a bespoke non-scattering atmospheric radiative transfer model using the HITRAN API for line absorptions (independently developed).
 ![ammonia plumes](../files/ammonia.jpg)
+*Top figure is retrieval of anthropogenic ammonia plumes from a fertilizer facility in Uzbekistan.Bottom figure is retrieval of the same facility (and time) done by Balasus et al. Visually the retrievals are identical.*
 
 ## Full Waveform Inversion using Devito
 Developed a seismic imaging tool using the finite difference DSL stencil for full waveform inversion. Generalizable for any 2D domains with bespoke acquisition geometry and optimization strategies. 
-![initial](../files/models.png)
-![final](../files/inverted.png)
+![starting model](../files/models.png)
+*True model is illustrated on the right, with U-shaped acquisition geometry around the domain providing adequate illumination. Right shows the starting (a priori) model prior to inversion.*
+![final model](../files/inverted.png)
+*Comparison of true model (left) and final inversion model (right). Visually many of the key features were retrieved correctly.*
 
 ## Monte Carlo Hurricane Track Model with Markov Chains
 Statistical hurricane forcasting tool utilizing synthetic hurricane track data to forecast hurricane tracks for 2005-2010. 

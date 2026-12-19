@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-# I'm Mees, a computational climate physicist
+# I'm Mees, a computational atmospheric and planetary physicist!
 
 <div style="text-align: left;">
 Welcome to my website! This serves as a summary of most of the projects I've been involved with over the years. They range broadly in scope, but generally I like mathy problems relating to earth, planetary science, and the climate. Have a look around! 

@@ -11,7 +11,7 @@ redirect_from:
 # I'm Mees, a computational climate physicist
 
 <div style="text-align: left;">
-I like hard geophysical inverse problems. Right now that means a bayesian optimal estimator framework for short wave infrared satellite retrievals of trace gases like ammonia. But in the past it's included paleontological tomography, wind energy optimization, snow density forecasting, and invasive species management. Bridging the gap between observations and modelling is my thing, always interested in having a conversation!
+Welcome to my website! This serves as a summary of most of the projects I've been involved with over the years. They range broadly in scope, but generally I like mathy problems relating to earth, planetary science, and the climate. Have a look around! 
 </div>
 
 <figure style="text-align: center;">
